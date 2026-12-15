@@ -1,0 +1,196 @@
+{
+    "faqs": [
+        {
+            "question": "What are the college working hours?",
+            "keywords": [
+                "college timings",
+                "working hours",
+                "college time"
+            ],
+            "answer": "The college working hours are from 9:00 AM to 4:00 PM on regular working days."
+        },
+        {
+            "question": "What courses are offered?",
+            "keywords": [
+                "courses offered",
+                "available courses",
+                "academic programmes",
+                "degree programmes",
+                "courses available"
+            ],
+            "answer": "Please visit the college website or contact the admission office for the complete list of courses offered."
+    },
+        {
+            "question": "When does the library open?",
+            "keywords": [
+                "library timing",
+                "library opening",
+                "library hours"
+            ],
+            "answer": "Please contact the college library for its current opening and closing timings."
+        },
+        {
+            "question": "How can I apply for a bus pass?",
+            "keywords": [
+                "bus pass",
+                "college bus",
+                "transport application"
+            ],
+            "answer": "Contact the college transport department to apply for a bus pass."
+        },
+        {
+            "question": "Where is the examination section?",
+            "keywords": [
+                "exam section",
+                "examination office",
+                "exam department"
+            ],
+            "answer": "Contact the college office to know the location of the examination section."
+        },
+        {
+            "question": "How do I pay my college fees?",
+            "keywords": [
+                "fee payment",
+                "pay fees",
+                "college fee"
+            ],
+            "answer": "Contact the accounts department for information about college fee payment."
+        },
+        {
+            "question": "How can I get my student ID card?",
+            "keywords": [
+                "identity card",
+                "id card",
+                "student card"
+            ],
+            "answer": "Contact the college office to request a new or replacement student ID card."
+        },
+        {
+            "question": "How can I contact the placement cell?",
+            "keywords": [
+                "placement office",
+                "placements",
+                "career guidance"
+            ],
+            "answer": "Contact the college placement and training department for placement-related information."
+        },
+        {
+            "question": "Are there any sports facilities?",
+            "keywords": [
+                "sports",
+                "playground",
+                "sports facilities"
+            ],
+            "answer": "Contact the physical education department for information about sports facilities."
+        },
+        {
+            "question": "How can I join a college club?",
+            "keywords": [
+                "student club",
+                "join club",
+                "technical club",
+                "cultural club"
+            ],
+            "answer": "Contact the respective club coordinators to learn about membership and activities."
+        },
+        {
+            "question": "How do I apply for leave?",
+            "keywords": [
+                "leave application",
+                "absence",
+                "leave request"
+            ],
+            "answer": "Submit a leave application to your class teacher or follow your department's leave procedure."
+        },
+        {
+            "question": "Where can I find the academic calendar?",
+            "keywords": [
+                "academic schedule",
+                "college calendar",
+                "semester dates"
+            ],
+            "answer": "Check the college website or contact your department for the latest academic calendar."
+        },
+        {
+            "question": "How can I get a bonafide certificate?",
+            "keywords": [
+                "bonafide",
+                "study certificate",
+                "student certificate"
+            ],
+            "answer": "Contact the college administrative office to request a bonafide certificate."
+        },
+        {
+            "question": "What should I do if I lose my ID card?",
+            "keywords": [
+                "lost id",
+                "missing identity card",
+                "replacement card"
+            ],
+            "answer": "Report the lost ID card to the college office and request a replacement."
+        },
+        {
+            "question": "How can I access the college Wi-Fi?",
+            "keywords": [
+                "wifi",
+                "internet access",
+                "wireless network"
+            ],
+            "answer": "Contact the college IT support team for Wi-Fi access details."
+        },
+        {
+            "question": "Where can I find internship opportunities?",
+            "keywords": [
+                "internships",
+                "internship opportunities",
+                "training opportunities"
+            ],
+            "answer": "Check placement cell announcements and official internship notifications."
+        },
+        {
+            "question": "How can I contact my department?",
+            "keywords": [
+                "department office",
+                "hod",
+                "faculty contact"
+            ],
+            "answer": "Contact your department office or class coordinator for assistance."
+        },
+        {
+            "question": "What is the procedure for exam registration?",
+            "keywords": [
+                "exam application",
+                "exam form",
+                "register for exams"
+            ],
+            "answer": "Follow the examination registration instructions issued by your college and university."
+        },
+        {
+            "question": "Where can I get my timetable?",
+            "keywords": [
+                "class schedule",
+                "lecture timetable",
+                "time table"
+            ],
+            "answer": "Get your class timetable from your department or college notice board."
+        },
+        {
+            "question": "Is there a canteen on campus?",
+            "keywords": [
+                "food",
+                "canteen",
+                "cafeteria"
+            ],
+            "answer": "Please check with the college administration for canteen facilities and operating hours."
+        },
+        {
+            "question": "How can I get my semester results?",
+            "keywords": [
+                "exam results",
+                "semester marks",
+                "result"
+            ],
+            "answer": "Check your semester results through the official university results portal."
+        }
+    ]
+}
